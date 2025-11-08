@@ -1,7 +1,8 @@
 {
   "name": "Heroku CD Project",
   "description": "Demonstrates Heroku Pipelines and Review Apps.",
-  "repository": "YOUR_GITHUB_REPO_URL_HERE", 
+  "repository": "https://github.com/95F2A42637/heroku-cd-project", 
   "keywords": ["node", "express", "heroku", "cd"],
   "success_url": "/"
+
 }
